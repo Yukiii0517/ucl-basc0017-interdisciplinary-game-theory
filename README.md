@@ -1,6 +1,6 @@
 # BASC0017 – Coursework 2: Me, Myself and I
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Yukiii0517/BASC0017/blob/main/BASC0017_CW2.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Yukiii0517/ucl-basc0017-interdisciplinary-game-theory/blob/main/BASC0017_CW2.ipynb)
 
 This repository holds the essay, code and figures for Coursework 2 of the UCL module BASC0017.
 
@@ -8,7 +8,7 @@ This repository holds the essay, code and figures for Coursework 2 of the UCL mo
 
 **Me, Myself and I** models sleep vs leisure as a bargaining game between your current self and your future self.
 
-- Final essay: [CW2-Final.pdf](https://github.com/Yukiii0517/BASC0017/blob/main/CW2-Final.pdf)
+- Final essay: [CW2-Final.pdf](https://github.com/Yukiii0517/ucl-basc0017-interdisciplinary-game-theory/blob/main/CW2-Final.pdf)
 - Mark: **78/100**
 
 ## The question
@@ -64,7 +64,7 @@ $$
 ## Repository structure
 
 ```
-BASC0017/
+ucl-basc0017-interdisciplinary-game-theory/
 ├── CW2-Final.pdf        # Final essay: Me, Myself and I (78/100)
 ├── BASC0017_CW2.ipynb   # Notebook that produces Figures 1 and 2
 └── README.md
