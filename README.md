@@ -64,26 +64,6 @@ BASC0017/
 └── README.md
 ```
 
-## How to run
-
-**Option 1 – Google Colab (easiest)**
-Click the **Open in Colab** badge at the top of this page, then choose *Runtime → Run all*.
-
-**Option 2 – On your own computer**
-
-```bash
-git clone https://github.com/Yukiii0517/BASC0017.git
-cd BASC0017
-pip install numpy matplotlib jupyter
-jupyter notebook BASC0017_CW2.ipynb
-```
-
-## Requirements
-
-- Python 3
-- NumPy
-- Matplotlib
-
 ## Author
 
 Yuki Jiang, University College London
