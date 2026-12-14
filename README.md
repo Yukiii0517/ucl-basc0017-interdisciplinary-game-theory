@@ -48,8 +48,6 @@ $$
 
 **Main result:** with diminishing utility, CS gets a larger share and FS gets a smaller one (red above blue, purple below green). As time becomes worth less at the margin, FS cares less about losing some of it, so CS can take more.
 
-Note: in the notebook, the code for Figure 2 appears before the code for Figure 1.
-
 ## Key takeaways from the essay
 
 1. **Present bias**: CS discounts the future more heavily than FS, so $\delta_{CS} < \delta_{FS}$.
