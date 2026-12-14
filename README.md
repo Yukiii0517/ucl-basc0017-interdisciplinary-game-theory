@@ -19,24 +19,24 @@ The two selves split a fixed amount of free time in an **infinite-horizon altern
 
 - $x$ = share of time given to **leisure** (CS) and $1 - x$ = share given to **sleep** (FS)
 - $\delta_{CS}$ and $\delta_{FS}$ = the discount factors of each self (how patient they are)
-- Payoffs: $\delta_{CS}^{\,t}\, u(x)$ for CS and $\delta_{FS}^{\,t}\, u(1 - x)$ for FS
+- Payoffs: $\delta_{CS}^{t} u(x)$ for CS and $\delta_{FS}^{t} u(1 - x)$ for FS
 
 In the stationary subgame perfect Nash equilibrium (SPNE), the first offer is accepted straight away. The notebook plots the case where **CS is the proposer**, under two utility functions.
 
 **Linear utility**, $u(x) = x$
 
 $$
-\text{Leisure (CS)} = \frac{1 - \delta_{FS}}{1 - \delta_{FS}\,\delta_{CS}}
+\text{Leisure (CS)} = \frac{1 - \delta_{FS}}{1 - \delta_{FS}\delta_{CS}}
 \qquad
-\text{Sleep (FS)} = \frac{\delta_{FS}\,(1 - \delta_{CS})}{1 - \delta_{FS}\,\delta_{CS}}
+\text{Sleep (FS)} = \frac{\delta_{FS}(1 - \delta_{CS})}{1 - \delta_{FS}\delta_{CS}}
 $$
 
 **Diminishing utility**, $u(x) = \sqrt{x}$
 
 $$
-\text{Leisure (CS)} = \frac{1 - \delta_{FS}^{2}}{1 - \delta_{FS}^{2}\,\delta_{CS}^{2}}
+\text{Leisure (CS)} = \frac{1 - \delta_{FS}^{2}}{1 - \delta_{FS}^{2}\delta_{CS}^{2}}
 \qquad
-\text{Sleep (FS)} = \frac{\delta_{FS}^{2}\,(1 - \delta_{CS}^{2})}{1 - \delta_{FS}^{2}\,\delta_{CS}^{2}}
+\text{Sleep (FS)} = \frac{\delta_{FS}^{2}(1 - \delta_{CS}^{2})}{1 - \delta_{FS}^{2}\delta_{CS}^{2}}
 $$
 
 ## Figures
